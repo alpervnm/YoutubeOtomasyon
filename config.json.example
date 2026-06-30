@@ -1,0 +1,17 @@
+{
+  "instagram": {
+    "username": "",
+    "password": "",
+    "enabled": false
+  },
+  "tiktok": {
+    "username": "",
+    "password": "",
+    "enabled": false
+  },
+  "downloader": {
+    "cookies_browser": "chrome",
+    "output_dir": "",
+    "format": "bestvideo[ext=mp4]+bestaudio[ext=m4a]/bestvideo+bestaudio/best"
+  }
+}

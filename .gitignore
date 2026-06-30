@@ -1,0 +1,31 @@
+# Özel API Anahtarları ve Kimlik Doğrulama Dosyaları
+client_secrets.json
+token.json
+quota_log.json
+config.json
+
+# İndirilen Videolar ve Geçici Dosyalar
+indirilen_videolar/
+*.mp4
+*.m4a
+*.webm
+
+# Python Önbellek Dosyaları
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.venv/
+venv/
+ENV/
+env/
+
+# IDE Dosyaları
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
